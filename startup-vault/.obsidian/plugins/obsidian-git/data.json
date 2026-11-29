@@ -1,0 +1,12 @@
+{
+  "basePath": "..",
+  "gitDir": "",
+  "differentIntervalCommitAndPush": true,
+  "autoSaveInterval": 10,
+  "autoPushInterval": 10,
+  "autoPullInterval": 5,
+  "autoPullOnBoot": true,
+  "pullBeforePush": true,
+  "syncMethod": "merge",
+  "disablePush": false
+}
