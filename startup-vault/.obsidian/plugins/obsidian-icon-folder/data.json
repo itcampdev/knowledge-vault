@@ -126,6 +126,13 @@
         "for": "folders",
         "order": 16,
         "useFilePath": true
+      },
+      {
+        "icon": "FasBriefcase",
+        "rule": "^swipecards/01 Бизнес-требования\\.md$",
+        "for": "files",
+        "order": 17,
+        "useFilePath": true
       }
     ],
     "extraMargin": {
