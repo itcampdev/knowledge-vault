@@ -1,0 +1,31 @@
+/* Явные размеры заголовков: # крупнее, ## меньше, ### ещё меньше */
+
+/* Режим редактирования (Live Preview / Source) */
+.markdown-source-view.mod-cm6 .cm-header-1,
+.markdown-source-view.mod-cm6 .cm-line .cm-header-1 { font-size: 2em; }
+.markdown-source-view.mod-cm6 .cm-header-2,
+.markdown-source-view.mod-cm6 .cm-line .cm-header-2 { font-size: 1.5em; }
+.markdown-source-view.mod-cm6 .cm-header-3,
+.markdown-source-view.mod-cm6 .cm-line .cm-header-3 { font-size: 1.25em; }
+
+/* Режим чтения и отрисованные заметки */
+.markdown-rendered h1,
+.markdown-preview-view h1 { font-size: 2em; }
+.markdown-rendered h2,
+.markdown-preview-view h2 { font-size: 1.5em; }
+.markdown-rendered h3,
+.markdown-preview-view h3 { font-size: 1.25em; }
+
+/* Таблицы на всю ширину текстовой области */
+.markdown-rendered table,
+.markdown-preview-view table,
+.markdown-source-view table,
+.cm-embed-block table {
+  width: 100%;
+  table-layout: auto;
+}
+.markdown-rendered .table-wrapper,
+.markdown-preview-view .table-wrapper,
+.markdown-source-view .table-wrapper {
+  width: 100%;
+}

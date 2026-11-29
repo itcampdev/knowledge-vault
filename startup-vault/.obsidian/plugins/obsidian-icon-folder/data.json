@@ -164,7 +164,7 @@
       },
       {
         "icon": "FasPalette",
-        "rule": "^swipecards/Функциональные требования \\(ФТ\\)/UI-UX$",
+        "rule": "^swipecards/Функциональные требования \\(ФТ\\)/Экраны \\(UI\\)$",
         "for": "folders",
         "order": 22,
         "useFilePath": true
@@ -412,6 +412,13 @@
         "rule": "^swipecards/Нефункциональные требования \\(НФТ\\)/Надёжность\\.md$",
         "for": "files",
         "order": 57,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasGlobe",
+        "rule": "^swipecards/Технические требования \\(TRD\\)/Доменные имена\\.md$",
+        "for": "files",
+        "order": 58,
         "useFilePath": true
       }
     ],
