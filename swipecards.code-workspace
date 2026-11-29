@@ -1,0 +1,24 @@
+{
+	"folders": [
+		{
+			"name": "swipecards (код)",
+			"path": "/var/www/swipecards"
+		},
+		{
+			"name": "swipecard-docs (Obsidian)",
+			"path": "startup-vault/01 Стартапы/swipecard"
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"**/.obsidian": true,
+			"**/.DS_Store": true
+		},
+		"search.exclude": {
+			"**/.obsidian": true
+		},
+		"files.associations": {
+			"*.md": "markdown"
+		}
+	}
+}
