@@ -1,4 +1,6 @@
-/* Заголовки: явные размеры, # > ## > ### (значения как в стандартной теме Obsidian) */
+/* Внешний вид документов: заголовки, чекбоксы, таблицы */
+
+/* ---------- Заголовки: явные размеры, # > ## > ### ---------- */
 
 body {
   --h1-size: 2em;
@@ -11,7 +13,6 @@ body {
 .markdown-source-view.mod-cm6 .HyperMD-header-2,
 .markdown-source-view.mod-cm6 .HyperMD-header-3 { font-size: 1em !important; }
 
-/* Размер задаём на внутреннем элементе и в режиме чтения */
 .markdown-source-view.mod-cm6 .cm-header-1,
 .markdown-rendered h1,
 .markdown-preview-view h1 { font-size: 2em !important; }
@@ -24,7 +25,37 @@ body {
 .markdown-rendered h3,
 .markdown-preview-view h3 { font-size: 1.3em !important; }
 
-/* Таблицы на всю ширину текстовой области (режимы чтения и Live Preview) */
+/* ---------- Отступ только ПОД заголовками (остальной текст не трогаем) ---------- */
+
+/* Режим чтения */
+.markdown-rendered h1,
+.markdown-preview-view h1 { margin-bottom: 1rem !important; }
+.markdown-rendered h2,
+.markdown-preview-view h2 { margin-bottom: 0.9rem !important; }
+.markdown-rendered h3,
+.markdown-preview-view h3 { margin-bottom: 0.8rem !important; }
+
+/* Режим редактирования (Live Preview) */
+.markdown-source-view.mod-cm6 .HyperMD-header-1 { padding-bottom: 1rem !important; }
+.markdown-source-view.mod-cm6 .HyperMD-header-2 { padding-bottom: 0.9rem !important; }
+.markdown-source-view.mod-cm6 .HyperMD-header-3 { padding-bottom: 0.8rem !important; }
+
+/* ---------- Чекбоксы ---------- */
+
+body {
+  --checkbox-size: 1.2em;
+  --checkbox-radius: 6px;
+  --checkbox-border-color: var(--text-faint);
+  --checkbox-border-color-hover: var(--interactive-accent);
+  --checkbox-color: var(--interactive-accent);
+  --checkbox-color-hover: var(--interactive-accent-hover);
+  --checkbox-marker-color: var(--background-primary);
+  --checklist-done-decoration: line-through;
+  --checklist-done-color: var(--text-faint);
+}
+
+/* ---------- Таблицы на всю ширину текстовой области ---------- */
+
 body { --table-width: 100%; }
 
 .markdown-rendered table,
