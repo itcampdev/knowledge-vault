@@ -2,5 +2,6 @@
   "newFileLocation": "folder",
   "newFileFolderPath": "00 Входящие",
   "attachmentFolderPath": "03 База знаний/attachments",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "showInlineTitle": false
 }
