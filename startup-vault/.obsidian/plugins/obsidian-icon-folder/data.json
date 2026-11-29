@@ -1,18 +1,144 @@
 {
-  "00 Входящие": "FasInbox",
-  "01 Стартапы": "FasRocket",
-  "02 Шаблоны": "FasClone",
-  "03 База знаний": "FasBook",
-  "04 Архив": "FasBoxArchive",
-  "Главная.md": "FasHouse",
-  "Начало работы.md": "FasCircleInfo",
-  "01 Стартапы/Пример стартапа/00 Обзор.md": "FasLightbulb",
-  "01 Стартапы/Пример стартапа/01 Бизнес-требования.md": "FasBriefcase",
-  "01 Стартапы/Пример стартапа/02 Технические требования.md": "FasGear",
-  "01 Стартапы/Пример стартапа/03 План запуска.md": "FasCalendarDays",
-  "01 Стартапы/Пример стартапа/04 Решения": "FasScaleBalanced",
-  "01 Стартапы/Пример стартапа/05 Риски.md": "FasTriangleExclamation",
-  "01 Стартапы/Пример стартапа/06 Метрики.md": "FasChartLine",
-  "01 Стартапы/Пример стартапа/07 Доска задач.md": "FasTableColumns",
-  "03 База знаний/Чек-лист запуска.md": "FasListCheck"
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [],
+    "recentlyUsedIconsSize": 5,
+    "rules": [
+      {
+        "icon": "FasInbox",
+        "rule": "^00 Входящие$",
+        "for": "folders",
+        "order": 0,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasRocket",
+        "rule": "^01 Стартапы$",
+        "for": "folders",
+        "order": 1,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasClone",
+        "rule": "^02 Шаблоны$",
+        "for": "folders",
+        "order": 2,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasBook",
+        "rule": "^03 База знани(?:й|\\u0438\\u0306)$",
+        "for": "folders",
+        "order": 3,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasBoxArchive",
+        "rule": "^04 Архив$",
+        "for": "folders",
+        "order": 4,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasScaleBalanced",
+        "rule": "^01 Стартапы/[^/]+/04 Решения$",
+        "for": "folders",
+        "order": 5,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasHouse",
+        "rule": "^Главная\\.md$",
+        "for": "files",
+        "order": 6,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasCircleInfo",
+        "rule": "^Начало работы\\.md$",
+        "for": "files",
+        "order": 7,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasLightbulb",
+        "rule": "^01 Стартапы/[^/]+/00 Обзор\\.md$",
+        "for": "files",
+        "order": 8,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasBriefcase",
+        "rule": "^01 Стартапы/[^/]+/01 Бизнес-требования\\.md$",
+        "for": "files",
+        "order": 9,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasGear",
+        "rule": "^01 Стартапы/[^/]+/02 Технические требования\\.md$",
+        "for": "files",
+        "order": 10,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasCalendarDays",
+        "rule": "^01 Стартапы/[^/]+/03 План запуска\\.md$",
+        "for": "files",
+        "order": 11,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasTriangleExclamation",
+        "rule": "^01 Стартапы/[^/]+/05 Риски\\.md$",
+        "for": "files",
+        "order": 12,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasChartLine",
+        "rule": "^01 Стартапы/[^/]+/06 Метрики\\.md$",
+        "for": "files",
+        "order": 13,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasTableColumns",
+        "rule": "^01 Стартапы/[^/]+/07 Доска задач\\.md$",
+        "for": "files",
+        "order": 14,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasListCheck",
+        "rule": "^03 База знани(?:й|\\u0438\\u0306)/Чек-лист запуска\\.md$",
+        "for": "files",
+        "order": 15,
+        "useFilePath": true
+      }
+    ],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  }
 }
