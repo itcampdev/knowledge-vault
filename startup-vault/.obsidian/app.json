@@ -3,5 +3,8 @@
   "newFileFolderPath": "00 Входящие",
   "attachmentFolderPath": "03 База знаний/attachments",
   "alwaysUpdateLinks": true,
-  "showInlineTitle": false
+  "showInlineTitle": false,
+  "readableLineLength": true,
+  "showLineNumber": false,
+  "showIndentGuide": true
 }

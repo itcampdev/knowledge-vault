@@ -1,31 +1,40 @@
-/* Явные размеры заголовков: # крупнее, ## меньше, ### ещё меньше */
+/* Заголовки: явные размеры, # > ## > ### (значения как в стандартной теме Obsidian) */
 
-/* Режим редактирования (Live Preview / Source) */
+body {
+  --h1-size: 2em;
+  --h2-size: 1.6em;
+  --h3-size: 1.3em;
+}
+
+/* Строка заголовка в режиме редактирования не масштабируется, чтобы размер не умножался на вложенном элементе */
+.markdown-source-view.mod-cm6 .HyperMD-header-1,
+.markdown-source-view.mod-cm6 .HyperMD-header-2,
+.markdown-source-view.mod-cm6 .HyperMD-header-3 { font-size: 1em !important; }
+
+/* Размер задаём на внутреннем элементе и в режиме чтения */
 .markdown-source-view.mod-cm6 .cm-header-1,
-.markdown-source-view.mod-cm6 .cm-line .cm-header-1 { font-size: 2em; }
-.markdown-source-view.mod-cm6 .cm-header-2,
-.markdown-source-view.mod-cm6 .cm-line .cm-header-2 { font-size: 1.5em; }
-.markdown-source-view.mod-cm6 .cm-header-3,
-.markdown-source-view.mod-cm6 .cm-line .cm-header-3 { font-size: 1.25em; }
-
-/* Режим чтения и отрисованные заметки */
 .markdown-rendered h1,
-.markdown-preview-view h1 { font-size: 2em; }
-.markdown-rendered h2,
-.markdown-preview-view h2 { font-size: 1.5em; }
-.markdown-rendered h3,
-.markdown-preview-view h3 { font-size: 1.25em; }
+.markdown-preview-view h1 { font-size: 2em !important; }
 
-/* Таблицы на всю ширину текстовой области */
+.markdown-source-view.mod-cm6 .cm-header-2,
+.markdown-rendered h2,
+.markdown-preview-view h2 { font-size: 1.6em !important; }
+
+.markdown-source-view.mod-cm6 .cm-header-3,
+.markdown-rendered h3,
+.markdown-preview-view h3 { font-size: 1.3em !important; }
+
+/* Таблицы на всю ширину текстовой области (режимы чтения и Live Preview) */
+body { --table-width: 100%; }
+
 .markdown-rendered table,
 .markdown-preview-view table,
 .markdown-source-view table,
-.cm-embed-block table {
-  width: 100%;
+.cm-embed-block table,
+.cm-table-widget table,
+.table-wrapper,
+.table-wrapper table {
+  width: 100% !important;
+  max-width: 100% !important;
   table-layout: auto;
-}
-.markdown-rendered .table-wrapper,
-.markdown-preview-view .table-wrapper,
-.markdown-source-view .table-wrapper {
-  width: 100%;
 }
