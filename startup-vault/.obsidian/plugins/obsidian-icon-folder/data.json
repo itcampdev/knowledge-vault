@@ -129,9 +129,289 @@
       },
       {
         "icon": "FasBriefcase",
-        "rule": "^swipecards/01 Бизнес-требования\\.md$",
-        "for": "files",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)$",
+        "for": "folders",
         "order": 17,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasGaugeHigh",
+        "rule": "^swipecards/Нефункциональные требования \\(НФТ\\)$",
+        "for": "folders",
+        "order": 18,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasCode",
+        "rule": "^swipecards/Технические требования \\(TRD\\)$",
+        "for": "folders",
+        "order": 19,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasScaleBalanced",
+        "rule": "^swipecards/Технические требования \\(TRD\\)/Решения$",
+        "for": "folders",
+        "order": 20,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasListCheck",
+        "rule": "^swipecards/Функциональные требования \\(ФТ\\)$",
+        "for": "folders",
+        "order": 21,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasPalette",
+        "rule": "^swipecards/Функциональные требования \\(ФТ\\)/UI-UX$",
+        "for": "folders",
+        "order": 22,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasDiagramProject",
+        "rule": "^swipecards/Функциональные требования \\(ФТ\\)/Бизнес-процессы$",
+        "for": "folders",
+        "order": 23,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasBookOpen",
+        "rule": "^swipecards/Функциональные требования \\(ФТ\\)/Истории \\(User Story\\)$",
+        "for": "folders",
+        "order": 24,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasRoute",
+        "rule": "^swipecards/Функциональные требования \\(ФТ\\)/Сценарии \\(Use Cases\\)$",
+        "for": "folders",
+        "order": 25,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasPen",
+        "rule": "^swipecards/Дневник реализации\\.md$",
+        "for": "files",
+        "order": 26,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasTableColumns",
+        "rule": "^swipecards/Доска \\(Kanban\\)\\.md$",
+        "for": "files",
+        "order": 27,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasFileLines",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/BRD\\.md$",
+        "for": "files",
+        "order": 28,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasBullseye",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/Аудитория\\.md$",
+        "for": "files",
+        "order": 29,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasEye",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/Видение\\.md$",
+        "for": "files",
+        "order": 30,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasVectorSquare",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/Границы\\.md$",
+        "for": "files",
+        "order": 31,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasChess",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/Конкуренты\\.md$",
+        "for": "files",
+        "order": 32,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasUsers",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/Люди\\.md$",
+        "for": "files",
+        "order": 33,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasMoneyBillWave",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/Модель\\.md$",
+        "for": "files",
+        "order": 34,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasCircleQuestion",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/Проблема\\.md$",
+        "for": "files",
+        "order": 35,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasTriangleExclamation",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/Риски\\.md$",
+        "for": "files",
+        "order": 36,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasChartPie",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/Рынок\\.md$",
+        "for": "files",
+        "order": 37,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasFlag",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/Цели\\.md$",
+        "for": "files",
+        "order": 38,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasGem",
+        "rule": "^swipecards/Бизнес-требования \\(БТ\\)/Ценность\\.md$",
+        "for": "files",
+        "order": 39,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasPenRuler",
+        "rule": "^swipecards/Нефункциональные требования \\(НФТ\\)/Дизайн\\.md$",
+        "for": "files",
+        "order": 40,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasShieldHalved",
+        "rule": "^swipecards/Нефункциональные требования \\(НФТ\\)/Защита\\.md$",
+        "for": "files",
+        "order": 41,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasHeartPulse",
+        "rule": "^swipecards/Нефункциональные требования \\(НФТ\\)/Надёжность\\.md$",
+        "for": "files",
+        "order": 42,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasRulerCombined",
+        "rule": "^swipecards/Нефункциональные требования \\(НФТ\\)/Рамки\\.md$",
+        "for": "files",
+        "order": 43,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasArrowTrendUp",
+        "rule": "^swipecards/Нефункциональные требования \\(НФТ\\)/Рост\\.md$",
+        "for": "files",
+        "order": 44,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasBolt",
+        "rule": "^swipecards/Нефункциональные требования \\(НФТ\\)/Скорость\\.md$",
+        "for": "files",
+        "order": 45,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasHardDrive",
+        "rule": "^swipecards/Нефункциональные требования \\(НФТ\\)/Хранение\\.md$",
+        "for": "files",
+        "order": 46,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasFileCode",
+        "rule": "^swipecards/Технические требования \\(TRD\\)/TRD\\.md$",
+        "for": "files",
+        "order": 47,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasCircleInfo",
+        "rule": "^swipecards/Технические требования \\(TRD\\)/Контекст\\.md$",
+        "for": "files",
+        "order": 48,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasCubes",
+        "rule": "^swipecards/Технические требования \\(TRD\\)/Модули\\.md$",
+        "for": "files",
+        "order": 49,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasDatabase",
+        "rule": "^swipecards/Технические требования \\(TRD\\)/Данные\\.md$",
+        "for": "files",
+        "order": 50,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasServer",
+        "rule": "^swipecards/Технические требования \\(TRD\\)/Среда\\.md$",
+        "for": "files",
+        "order": 51,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasPlug",
+        "rule": "^swipecards/Функциональные требования \\(ФТ\\)/Интеграции\\.md$",
+        "for": "files",
+        "order": 52,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasUserShield",
+        "rule": "^swipecards/Функциональные требования \\(ФТ\\)/Ролевая модель \\(RBAC, CRUD\\)\\.md$",
+        "for": "files",
+        "order": 53,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasBook",
+        "rule": "^03 База знани(?:й|\\u0438\\u0306)$",
+        "for": "folders",
+        "order": 54,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasListCheck",
+        "rule": "^03 База знани(?:й|\\u0438\\u0306)/Чек-лист запуска\\.md$",
+        "for": "files",
+        "order": 55,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasPenRuler",
+        "rule": "^swipecards/Нефункциональные требования \\(НФТ\\)/Дизайн\\.md$",
+        "for": "files",
+        "order": 56,
+        "useFilePath": true
+      },
+      {
+        "icon": "FasHeartPulse",
+        "rule": "^swipecards/Нефункциональные требования \\(НФТ\\)/Надёжность\\.md$",
+        "for": "files",
+        "order": 57,
         "useFilePath": true
       }
     ],
