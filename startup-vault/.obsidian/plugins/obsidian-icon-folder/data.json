@@ -119,6 +119,13 @@
         "for": "files",
         "order": 15,
         "useFilePath": true
+      },
+      {
+        "icon": "FasRocket",
+        "rule": "^swipecards$",
+        "for": "folders",
+        "order": 16,
+        "useFilePath": true
       }
     ],
     "extraMargin": {
